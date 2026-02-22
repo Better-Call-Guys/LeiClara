@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #1b0a0a;
+}
+
+h1 {
+    color: #f2f2f2;
+    text-align: center;
+}
+
+p {
+    color: #f2f2f2;
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 20px 0;
+    margin-left: 250px;
+    margin-right: 250px;
+}
+
+.dev {
+    color: #fffb00;
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 20px 0;
+    margin-top: 100px;
+    margin-left: 250px;
+    margin-right: 250px;
+    text-align: center;
+}
+
+.img-dev {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 500px;
+}
